@@ -1,4 +1,5 @@
-**# Logitech RightSight Basic Install**
+** Logitech RightSight Basic Install**
+
 If you’re not familiar with Logitech RightSight, it finds human figures within the camera’s field of view and automatically pans, tilts, and zooms to comfortably frame everyone in the meeting. By focusing on people rather than the empty space around them, RightSight makes eye contact and engagement feel easy and natural for more productive meetings.
 
 To Learn more, check out the Logitech RightSense Video on Logitech’s youtube page
@@ -15,21 +16,32 @@ It is recommend you run these commands, or command prompt, using elevated/admin 
 
 Before you run the update, it is recommended you shut down any meeting apps that may use the camera.
 In Windows, this can be easily achieved by running taskkill commands with the associated .exe for the application.
+
 Taskkill -> kills the task specified
+
 /f -> forces this command even if the task is running
+
 /im -> Allows you to specify the /exe name rather than the Process ID
 
 E.g.
+
 SkypeForBusiness: 
 taskkill /f /im lync.exe 
 
-Zoom	taskkill /f /im zoom.exe
-ZoomRooms	taskkill /f /im zoomrooms.exe
-Cisco Jabber	taskkill /f /im CiscoJabber.exe
-MS Teams	taskkill /f /im teams.exe
-Skype	taskkill /f /im skype.exe
-SkypeForBusiness	taskkill /f /im lync.exe 
-Skype Room System 	taskkill /f /im Microsoft.SkypeRoomSystem.exe 
+* Zoom:	
+taskkill /f /im zoom.exe
+* ZoomRooms:
+taskkill /f /im zoomrooms.exe
+* Cisco Jabber:	
+taskkill /f /im CiscoJabber.exe
+* MS Teams:	
+taskkill /f /im teams.exe
+* Skype:	
+taskkill /f /im skype.exe
+* SkypeForBusiness:	
+taskkill /f /im lync.exe 
+* Skype Room System: 	
+taskkill /f /im Microsoft.SkypeRoomSystem.exe 
 
 
 
